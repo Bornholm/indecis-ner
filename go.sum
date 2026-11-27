@@ -1,7 +1,7 @@
 github.com/bornholm/go-anon v0.5.0 h1:s8FHOzmv5hOypCU6XGJKccV4k2rdpOrq5TX/ol9NayA=
 github.com/bornholm/go-anon v0.5.0/go.mod h1:2qUA7qls8CcO/j0pBJEw8rsdtgE1w1GAhHcNGAMP/+Q=
-github.com/bornholm/indecis v0.5.0 h1:DybNqpTWc9j6tOEN7fx5ghitb5tEs3diHGSNkryWttQ=
-github.com/bornholm/indecis v0.5.0/go.mod h1:nNkoX8XEWjrabPBAQQBdwkaZBPcaFSjYQWMD4FMTf/I=
+github.com/bornholm/indecis v0.11.0 h1:L6HJf3xjztVVerskLNv22YRqNA7CUNx/d2ItjcXhTAo=
+github.com/bornholm/indecis v0.11.0/go.mod h1:nNkoX8XEWjrabPBAQQBdwkaZBPcaFSjYQWMD4FMTf/I=
 github.com/clipperhouse/uax29/v2 v2.7.0 h1:+gs4oBZ2gPfVrKPthwbMzWZDaAFPGYK72F0NJv2v7Vk=
 github.com/clipperhouse/uax29/v2 v2.7.0/go.mod h1:EFJ2TJMRUaplDxHKj1qAEhCtQPW2tJSwu5BF98AuoVM=
 github.com/davecgh/go-spew v1.1.1 h1:vj9j/u1bqnvCEfJOwUhtlOARqs3+rkHYY13jYWTU97c=
