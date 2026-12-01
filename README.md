@@ -19,8 +19,8 @@ Each line is detailed, with its test set and its limits, in the page it links to
 | Named entities, 367 French sentences absent from training | F1 0.810 against 0.797 for the CRF, PER 0.921 against 0.919, 4.4 ms per sentence against 8.0 ms | [Named entities](docs/named-entities.md) |
 | TAB, 127 rulings in English, bias 2 | Recall 0.934, direct identifiers 0.992, quasi-identifiers 0.926, precision 0.768 | [TAB](docs/tab.md) |
 | TAB translated into French, `work-fam-p576`, bias 3 | Recall 0.921, precision 0.681 | [Model size](docs/model-size.md#a-smaller-model-pruning-and-distillation) |
-| French workplace prose, 98 documents, `work-fam-p576`, bias 6 | 17 passages exposed of 2,054, 1.1% of the characters leaked | [Model size](docs/model-size.md#a-smaller-model-pruning-and-distillation), [Leaks](docs/leaks.md) |
-| Relatives, family situation, life events, 29 documents, same model and bias | 16 passages exposed of 720, 4.7% of the characters leaked | [Leaks](docs/leaks.md#relatives-family-situation-life-events) |
+| French workplace prose, 98 documents, `work-fam-p576`, bias 6 | 17 passages exposed of 2,054, 1.1% of the characters leaked | [Model size](docs/model-size.md#a-smaller-model-pruning-and-distillation), [Leaks](docs/leaks.md#leaks) |
+| Relatives, family situation, life events, 29 documents, same model and bias | 16 passages exposed of 720, 4.7% of the characters leaked | [Model size](docs/model-size.md#a-smaller-model-pruning-and-distillation), [Leaks](docs/leaks.md#relatives-family-situation-life-events) |
 | Special category given to a passage with no word seen in training | 0 to 26% recall by category, 95% for union membership | [Workplace documents](docs/workplace-documents.md#words-never-seen-in-training) |
 
 ## Documentation
@@ -82,4 +82,4 @@ bin/indecis-anon -model runs/work-fam-p576 -bias 5 -strict -input note.docx -out
 
 ## Status
 
-Depends on indecis v0.5.0. The weights of `runs/work-fam-p576` are 276 MB (bf16 embedding table), go-anon's French CRF 278 MB.
+Depends on indecis v0.11.0. The weights of `runs/work-fam-p576` are 276 MB (bf16 embedding table), go-anon's French CRF 278 MB.

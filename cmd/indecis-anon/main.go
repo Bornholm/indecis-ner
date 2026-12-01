@@ -46,7 +46,7 @@ var walkers = map[string]func(string) (docprocessor.Walker, error){
 
 func main() {
 	model := flag.String("model", "runs/work-fam-p576", "indecis masking model")
-	bias := flag.Float64("bias", 5, "decoding bias towards masking: higher leaks less and masks more (README, Leaks)")
+	bias := flag.Float64("bias", 5, "decoding bias towards masking: higher leaks less and masks more (docs/leaks.md)")
 	input := flag.String("input", "", "document to anonymize (required)")
 	output := flag.String("output", "", "anonymized document (required)")
 	strategy := flag.String("strategy", "tag", `"tag" (typed placeholders, reversible with the mapping) or "redact"`)

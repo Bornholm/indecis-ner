@@ -51,4 +51,4 @@ Characters leaked overstate what leaks in long passages: in "divorce [prononcé 
 
 - On family data, a third fewer passages are exposed; elsewhere the differences are a few passages either way. The share of masked characters that are labeled does not move (62% on the family test, 59% in prose at bias 6). TAB is unchanged (bias 3: English quasi 0.933, French 0.923).
 - What is still exposed: situations stated in a few common words ("sans logement", "en arrêt prolongé", "La pension alimentaire", "a repris un emploi salarié"), and unnamed services ("Direction des ressources humaines", "la plateforme Indemnisation").
-- `runs/work-fam` is now the default model of `indecis-anon`.
+- `runs/work-fam` became the default model of `indecis-anon`, until `runs/work-fam-p576` [replaced it](model-size.md#a-smaller-model-pruning-and-distillation).
